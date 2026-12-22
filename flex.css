@@ -1,0 +1,38 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.parent {
+  border: 3px solid cornflowerblue;
+  display: flex;
+  gap: 20px;
+}
+
+.child1 {
+  background-color: #1abc9c;
+  height: 150px;
+  flex: 1;
+}
+
+.child2 {
+  background-color: #3498db;
+  height: 150px;
+  flex: 1;
+}
+
+.child3 {
+  background-color: #f1c40f;
+  height: 150px;
+  flex: 1;
+}
+
+/* 
+.box {
+  border: 5px solid deeppink;
+  height: 300px;
+  width: 600px;
+  padding: 10px;
+  margin: 10px;
+} */

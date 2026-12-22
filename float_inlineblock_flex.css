@@ -1,0 +1,113 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+h1 {
+  border: 3px solid #000;
+  border-left-color: orange;
+  border-top-color: red;
+  border-bottom-color: red;
+  border-right-color: orange;
+  width: 400px;
+  text-align: center;
+  margin: 30px auto;
+  color: orangered;
+}
+
+.parent1 {
+  border: 3px solid red;
+}
+
+
+.child1 {
+  height: 150px;
+  background-color: #1abc9c;
+  width: 33.33%;
+  float: left;
+}
+
+.child2 {
+  height: 150px;
+  background-color: #3498db;
+  width: 33.33%;
+  float: left;
+}
+
+.child3 {
+  height: 150px;
+  background-color: #f1c40f;
+  width: 33.33%;
+  float: left;
+}
+
+.parent1::after {
+  display: block;
+  content: "";
+  clear: both;
+}
+
+
+
+.parent11 {
+  border: 3px solid red;
+}
+
+.child11 {
+  height: 150px;
+  background-color: #1abc9c;
+  width: 33.33%;
+  display: inline-block;
+  margin-right: -4px;
+}
+
+.child12 {
+  height: 150px;
+  background-color: #3498db;
+  width: 33.33%;
+  display: inline-block;
+  margin-right: -4px;
+}
+
+.child13 {
+  height: 150px;
+  background-color: #f1c40f;
+  width: 33.33%;
+  display: inline-block;
+  margin-right: -4px;
+}
+
+.parent21 {
+  border: 3px solid red;
+  display: flex;
+
+}
+
+.child21 {
+  height: 150px;
+  background-color: #1abc9c;
+  width: 33.33%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.child22 {
+  height: 150px;
+  background-color: #3498db;
+  width: 33.33%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.child23 {
+  height: 150px;
+  background-color: #f1c40f;
+  width: 33.33%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
