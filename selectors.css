@@ -1,0 +1,54 @@
+/* * {
+  margin: 0;
+  padding: 0;
+}
+
+P {
+  color: red;
+}
+
+.clrblue {
+  color: blue;
+}
+
+.fz72 {
+  font-size: 72px;
+}
+
+#fz72 {
+  font-size: 132px;
+}
+
+#clrblue {
+  font-size: 133px;
+  color: #00f;
+} */
+
+
+div p {
+  font-size: 72px;
+  color: red;
+}
+
+input[placeholder="Enter your name"] {
+  background-color: silver;
+}
+
+p~p {
+  font-size: 142px;
+  color: blue;
+}
+
+
+
+/* 
+Universal	              *	                            Selects all elements
+Type	                  p	                            Selects elements by tag
+Class	                 .box	                          Selects elements by class
+ID	                    #heading        	            Selects element by ID
+Child	                  div > p         	            Selects direct children
+Descendant	            div p	                        Selects all descendants
+Attribute	              [type="text"]   	            Selects by attribute
+Adjacent Sibling	      h1 + p	                      Selects immediately next sibling
+General Sibling	        h1 ~ p	                      Selects all matching following siblings
+*/
